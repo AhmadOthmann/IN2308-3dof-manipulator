@@ -1,0 +1,18 @@
+# Simulink build artifacts
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.original
+
+# Submission bundle (rebuilt from sources)
+submission/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
